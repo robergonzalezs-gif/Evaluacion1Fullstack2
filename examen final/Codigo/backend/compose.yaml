@@ -1,0 +1,34 @@
+name: sanmarcos-backend
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: sanmarcos
+      MYSQL_USER: ${DB_USER:?Configurar DB_USER en .env}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Configurar DB_PASSWORD en .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Configurar MYSQL_ROOT_PASSWORD en .env}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  backend:
+    build: .
+    ports:
+      - "8080:8080"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/sanmarcos?allowPublicKeyRetrieval=true&useSSL=false
+      DB_USER: ${DB_USER:?Configurar DB_USER en .env}
+      DB_PASSWORD: ${DB_PASSWORD:?Configurar DB_PASSWORD en .env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Configurar ADMIN_PASSWORD en .env}
+      JWT_SECRET: ${JWT_SECRET:?Configurar JWT_SECRET en .env}
+      CORS_ORIGINS: ${CORS_ORIGINS}
+      AUTH_ORIGINS: ${AUTH_ORIGINS}
+      AUTH_COOKIE_SECURE: ${AUTH_COOKIE_SECURE:-false}
+volumes:
+  mysql-data:

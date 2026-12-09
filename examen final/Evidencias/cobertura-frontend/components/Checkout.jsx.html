@@ -1,0 +1,193 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for components/Checkout.jsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../prettify.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../index.html">All files</a> / <a href="index.html">components</a> Checkout.jsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">79.31% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>23/29</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">55.55% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>30/54</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">72.22% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>13/18</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">86.66% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>13/15</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line medium'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">66x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import { useState } from 'react';
+import { regions, normalizeRegion } from '../data/regions.js';
+import { validateDelivery, formatPrice } from '../utils/validation.js';
+import { cartSummary } from '../utils/cart.js';
+&nbsp;
+export function DeliverySummary({ delivery }) {
+  <span class="missing-if-branch" title="else path not taken" >E</span>if (!delivery) return &lt;p&gt;Orden anterior al registro de datos de entrega.&lt;/p&gt;;
+<span class="cstat-no" title="statement not covered" >  return &lt;dl className="row"&gt;&lt;dt className="col-sm-4"&gt;Entrega&lt;/dt&gt;&lt;dd className="col-sm-8"&gt;{delivery.deliveryMethod === 'RETIRO' ? 'Retiro en tienda' : 'Despacho a domicilio'}&lt;/dd&gt;&lt;dt className="col-sm-4"&gt;Recibe&lt;/dt&gt;&lt;dd className="col-sm-8"&gt;{delivery.recipient}&lt;/dd&gt;{delivery.deliveryMethod === 'DOMICILIO' &amp;&amp; &lt;&gt;&lt;dt className="col-sm-4"&gt;Dirección&lt;/dt&gt;&lt;dd className="col-sm-8"&gt;{delivery.address}, {delivery.commune}, {delivery.region}&lt;/dd&gt;&lt;/&gt;}&lt;/dl&gt;;</span>
+}
+&nbsp;
+export default function Checkout({ user, cart, products, busy, onConfirm, initialDelivery }) {
+  const [form, setForm] = useState(initialDelivery || { deliveryMethod: 'RETIRO', recipient: `${user.name || <span class="branch-1 cbranch-no" title="branch not covered" >''}</span> ${user.lastName || <span class="branch-1 cbranch-no" title="branch not covered" >''}</span>`.trim(), region: normalizeRegion(user.region), commune: user.commune || <span class="branch-1 cbranch-no" title="branch not covered" >'',</span> address: user.address || <span class="branch-1 cbranch-no" title="branch not covered" >'' </span>});
+  const [errors, setErrors] = useState({});
+  const unavailable = cart.some(item =&gt; !products.find(p =&gt; p.id === item.id &amp;&amp; p.stock &gt;= item.quantity));
+  const update = (name, value) =&gt; setForm(previous =&gt; ({ ...previous, [name]: value, ...(name === 'region' ? <span class="branch-0 cbranch-no" title="branch not covered" >{ commune: '' } </span>: {}) }));
+  function submit(event) {
+    event.preventDefault();
+    const next = validateDelivery(form); setErrors(next);
+    if (!busy &amp;&amp; cart.length &amp;&amp; !unavailable &amp;&amp; !Object.keys(next).length) onConfirm(form);
+  }
+  return &lt;main className="container narrow py-5"&gt;&lt;h1&gt;Finalizar compra&lt;/h1&gt;&lt;p&gt;Revisa tu pedido y confirma la entrega. Esta tienda académica no realiza cobros.&lt;/p&gt;
+    {!cart.length ? <span class="branch-0 cbranch-no" title="branch not covered" >&lt;p&gt;Tu carrito está vacío. &lt;a href="#/productos"&gt;Volver al catálogo&lt;/a&gt;&lt;/p&gt; </span>: &lt;&gt;
+      &lt;section className="card card-body mb-4"&gt;&lt;h2 className="h4"&gt;Resumen del pedido&lt;/h2&gt;&lt;ul&gt;{cart.map(item =&gt; { const p = products.find(p =&gt; p.id === item.id); return &lt;li key={item.id}&gt;{p?.name || <span class="branch-1 cbranch-no" title="branch not covered" >'Producto no disponible'}</span> · {item.quantity} × {formatPrice(p?.price)}&lt;/li&gt;; })}&lt;/ul&gt;&lt;strong&gt;Total: {formatPrice(cartSummary(cart, products).total)}&lt;/strong&gt;&lt;p className="small mb-0"&gt;Entrega sin costo en esta demostración.&lt;/p&gt;&lt;/section&gt;
+      {unavailable &amp;&amp; &lt;p className="alert alert-danger" role="alert"&gt;Revisa el carrito: hay productos no disponibles o cantidades superiores al stock.&lt;/p&gt;}
+      &lt;form className="card card-body" onSubmit={submit} noValidate&gt;&lt;fieldset disabled={busy}&gt;&lt;legend className="h4"&gt;Datos de entrega&lt;/legend&gt;
+        &lt;label className="form-label w-100"&gt;Forma de entrega&lt;select className="form-select" value={form.deliveryMethod} onChange={e =&gt; update('deliveryMethod', e.target.value)}&gt;&lt;option value="RETIRO"&gt;Retiro en tienda&lt;/option&gt;&lt;option value="DOMICILIO"&gt;Despacho a domicilio&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+        &lt;label className="form-label w-100"&gt;Nombre de quien recibe&lt;input autoComplete="name" className="form-control" required maxLength={150} value={form.recipient} onChange={<span class="fstat-no" title="function not covered" >e </span>=&gt; <span class="cstat-no" title="statement not covered" >update('recipient', e.target.value)}</span> /&gt;{errors.recipient &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;span className="invalid-feedback"&gt;{errors.recipient}&lt;/span&gt;}</span>&lt;/label&gt;
+        {form.deliveryMethod === 'DOMICILIO' &amp;&amp; &lt;&gt;&lt;label className="form-label w-100"&gt;Región&lt;select autoComplete="address-level1" className="form-select" value={form.region} onChange={<span class="fstat-no" title="function not covered" >e </span>=&gt; <span class="cstat-no" title="statement not covered" >update('region', e.target.value)}</span>&gt;&lt;option value=""&gt;Selecciona&lt;/option&gt;{Object.keys(regions).map(r =&gt; &lt;option key={r}&gt;{r}&lt;/option&gt;)}&lt;/select&gt;{errors.region &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;span className="invalid-feedback"&gt;{errors.region}&lt;/span&gt;}</span>&lt;/label&gt;&lt;label className="form-label w-100"&gt;Comuna&lt;select autoComplete="address-level2" className="form-select" disabled={!form.region} value={form.commune} onChange={<span class="fstat-no" title="function not covered" >e </span>=&gt; <span class="cstat-no" title="statement not covered" >update('commune', e.target.value)}</span>&gt;&lt;option value=""&gt;Selecciona&lt;/option&gt;{(regions[form.region] || <span class="branch-1 cbranch-no" title="branch not covered" >[])</span>.map(c =&gt; &lt;option key={c}&gt;{c}&lt;/option&gt;)}&lt;/select&gt;{errors.commune &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;span className="invalid-feedback"&gt;{errors.commune}&lt;/span&gt;}</span>&lt;/label&gt;&lt;label className="form-label w-100"&gt;Dirección&lt;input className="form-control" autoComplete="street-address" maxLength={300} required value={form.address} onChange={<span class="fstat-no" title="function not covered" >e </span>=&gt; <span class="cstat-no" title="statement not covered" >update('address', e.target.value)}</span> /&gt;{errors.address &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;span className="invalid-feedback"&gt;{errors.address}&lt;/span&gt;}</span>&lt;/label&gt;&lt;/&gt;}
+        &lt;button className="btn btn-success mt-3" disabled={unavailable}&gt;{busy ? <span class="branch-0 cbranch-no" title="branch not covered" >'Confirmando…' </span>: 'Confirmar pedido'}&lt;/button&gt;&lt;a className="btn btn-link" href="#/productos"&gt;Seguir comprando&lt;/a&gt;
+      &lt;/fieldset&gt;&lt;/form&gt;&lt;/&gt;}
+  &lt;/main&gt;;
+}
+&nbsp;
+export function CheckoutResult({ order, error }) {
+  return &lt;main className="container narrow py-5"&gt;&lt;h1&gt;{error ? 'No se pudo confirmar la compra' : <span class="branch-1 cbranch-no" title="branch not covered" >order ? 'Compra confirmada' : 'Consulta tus pedidos'}</span>&lt;/h1&gt;{error ? &lt;&gt;&lt;p className="alert alert-danger" role="alert"&gt;{error}&lt;/p&gt;&lt;p&gt;Conservamos el carrito. Si se perdió la conexión, revisa tus órdenes antes de reintentar; el mismo intento no descontará stock dos veces.&lt;/p&gt;&lt;a className="btn btn-success" href="#/comprar"&gt;Revisar y reintentar&lt;/a&gt;&lt;/&gt; : <span class="branch-1 cbranch-no" title="branch not covered" >order ? &lt;section className="card card-body"&gt;&lt;p className="text-break"&gt;Número: &lt;strong&gt;{order.id}&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;{order.items.map(<span class="fstat-no" title="function not covered" >i </span>=&gt; <span class="cstat-no" title="statement not covered" >&lt;li key={i.id}&gt;{i.name} · {i.quantity} × {formatPrice(i.price)}&lt;/li&gt;)</span>}&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Total: {formatPrice(order.total)}&lt;/strong&gt;&lt;/p&gt;&lt;DeliverySummary delivery={order.delivery} /&gt;&lt;p&gt;No se realizó ningún cobro.&lt;/p&gt;&lt;/section&gt; : &lt;p&gt;El resumen de la compra está disponible en tus órdenes.&lt;/p&gt;}</span>&lt;a className="btn btn-outline-success mt-3 me-2" href="#/mis-ordenes"&gt;Ver mis órdenes&lt;/a&gt;&lt;a className="btn btn-link mt-3" href="#/productos"&gt;Volver a la tienda&lt;/a&gt;&lt;/main&gt;;
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-07T03:08:30.897Z
+            </div>
+        <script src="../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../sorter.js"></script>
+        <script src="../block-navigation.js"></script>
+    </body>
+</html>
+    

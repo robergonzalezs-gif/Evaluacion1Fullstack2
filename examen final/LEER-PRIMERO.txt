@@ -1,0 +1,16 @@
+EXAMEN FINAL - VETERINARIA SAN MARCOS
+
+ENTREGABLES DE LA PAUTA (9):
+1 y 2. ENLACES-GITHUB.txt: completar enlaces públicos frontend y backend.
+3 y 4. Comprimidos/frontend.zip y backend.zip: código fuente separado y pruebas.
+5. Documentacion/01-ERS.pdf
+6. Documentacion/02-Manual-de-usuario.pdf
+7. Documentacion/05-Cobertura-y-pruebas.pdf
+8. Documentacion/04-Documentacion-APIs.pdf
+9. Documentacion/03-APIs-e-integracion.pdf
+
+Código descomprimido en Codigo/frontend y Codigo/backend. Cada uno incluye README de instalación y .env.example. Configurar credenciales propias; no se incluyen contraseñas locales, dependencias ni compilados.
+Primero configurar MySQL y ejecutar backend siguiendo su README. Después instalar dependencias y ejecutar frontend siguiendo su README.
+SQL contiene estructura sin datos privados. Evidencias contiene resultados previos de las pruebas y cobertura. Documentacion/Editables permite completar datos académicos. El guion de presentación es material de apoyo.
+Leer 07-Actualizacion-ofertas.txt junto al manual: describe los últimos cambios visuales, posteriores a las capturas.
+Completar nombres y enlaces GitHub antes del envío; no se han publicado repositorios ni enviado archivos al profesor.

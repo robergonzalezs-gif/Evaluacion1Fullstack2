@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-12-07",
+  "entorno": "MySQL local 33316 + API 8080 + React 3000",
+  "resultado": "APROBADO",
+  "capturas": 16,
+  "checks": [
+    "Compra y entrega precargada",
+    "Orden persiste y sesión se recupera al recargar",
+    "Cliente bloqueado del panel",
+    "Vendedor sin edición",
+    "Administrador gestiona productos, usuarios, órdenes y consultas"
+  ],
+  "erroresJavaScript": []
+}

@@ -1,0 +1,169 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/C:/apache-maven/lib/jansi-2.4.2.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/apache-maven/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< cl.sanmarcos:vet-api >------------------------
+[INFO] Building Veterinaria San Marcos API 3.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ vet-api ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ vet-api ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 42 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ vet-api ---
+[INFO] skip non existing resourceDirectory [CARPETA_DEL_PROYECTO]\PARA-GITHUB\sanmarcos-backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ vet-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] /[CARPETA_DEL_PROYECTO]/PARA-GITHUB/sanmarcos-backend/src/test/java/cl/sanmarcos/vet/ProductApiTest.java: Some input files use or override a deprecated API.
+[INFO] /[CARPETA_DEL_PROYECTO]/PARA-GITHUB/sanmarcos-backend/src/test/java/cl/sanmarcos/vet/ProductApiTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ vet-api ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.sanmarcos.vet.auth.AuthApiTest
+00:08:29.874 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.sanmarcos.vet.auth.AuthApiTest]: AuthApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:08:30.134 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.sanmarcos.vet.VetApplication for test class cl.sanmarcos.vet.auth.AuthApiTest
+00:08:30.240 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.sanmarcos.vet.auth.AuthApiTest]: AuthApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:08:30.242 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.sanmarcos.vet.VetApplication for test class cl.sanmarcos.vet.auth.AuthApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-07T00:08:30.869-03:00  INFO 39212 --- [vet-api] [           main] cl.sanmarcos.vet.auth.AuthApiTest        : Starting AuthApiTest using Java 24.0.2 with PID 39212 (started by ALIENWARE X15 R1 in [CARPETA_DEL_PROYECTO]\PARA-GITHUB\sanmarcos-backend)
+2026-12-07T00:08:30.872-03:00  INFO 39212 --- [vet-api] [           main] cl.sanmarcos.vet.auth.AuthApiTest        : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T00:08:32.092-03:00  INFO 39212 --- [vet-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T00:08:32.186-03:00  INFO 39212 --- [vet-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 80 ms. Found 8 JPA repository interfaces.
+2026-12-07T00:08:33.457-03:00  INFO 39212 --- [vet-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-07T00:08:33.490-03:00  INFO 39212 --- [vet-api] [           main] o.a.coyote.http11.Http11Nio2Protocol     : Initializing ProtocolHandler ["http-nio2-auto-1"]
+2026-12-07T00:08:33.492-03:00  INFO 39212 --- [vet-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T00:08:33.493-03:00  INFO 39212 --- [vet-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07T00:08:33.600-03:00  INFO 39212 --- [vet-api] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2676 ms
+2026-12-07T00:08:33.957-03:00  INFO 39212 --- [vet-api] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07T00:08:34.075-03:00  INFO 39212 --- [vet-api] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-07T00:08:34.679-03:00  INFO 39212 --- [vet-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T00:08:34.727-03:00  INFO 39212 --- [vet-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T00:08:34.990-03:00  INFO 39212 --- [vet-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:auth_test user=DINOBOX
+2026-12-07T00:08:34.992-03:00  INFO 39212 --- [vet-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T00:08:35.102-03:00  INFO 39212 --- [vet-api] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:auth_test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: AUTH_TEST/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T00:08:36.699-03:00  INFO 39212 --- [vet-api] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T00:08:36.790-03:00  INFO 39212 --- [vet-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T00:08:36.911-03:00  INFO 39212 --- [vet-api] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T00:08:39.357-03:00  INFO 39212 --- [vet-api] [           main] o.a.coyote.http11.Http11Nio2Protocol     : Starting ProtocolHandler ["http-nio2-auto-1"]
+2026-12-07T00:08:39.382-03:00  INFO 39212 --- [vet-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 54850 (http) with context path '/'
+2026-12-07T00:08:39.392-03:00  INFO 39212 --- [vet-api] [           main] cl.sanmarcos.vet.auth.AuthApiTest        : Started AuthApiTest in 8.887 seconds (process running for 10.668)
+2026-12-07T00:08:39.790-03:00  WARN 39212 --- [vet-api] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-07T00:08:39.791-03:00  WARN 39212 --- [vet-api] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-07T00:08:40.032-03:00  INFO 39212 --- [vet-api] [2-auto-1-exec-8] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07T00:08:40.032-03:00  INFO 39212 --- [vet-api] [2-auto-1-exec-8] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-07T00:08:40.034-03:00  INFO 39212 --- [vet-api] [2-auto-1-exec-8] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-07T00:08:42.660-03:00  WARN 39212 --- [vet-api] [2-auto-1-exec-7] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23503, SQLState: 23503
+2026-12-07T00:08:42.661-03:00  WARN 39212 --- [vet-api] [2-auto-1-exec-7] org.hibernate.orm.jdbc.error             : Violaci?n de una restricci?n de Integridad Referencial: "FKOCIMC7DTR037RH4LS4L95NLFI: PUBLIC.ORDER_ITEMS FOREIGN KEY(PRODUCT_ID) REFERENCES PUBLIC.PRODUCTS(ID) ('50c3a533-96fb-49b9-b108-deddd8a63490')"
+Referential integrity constraint violation: "FKOCIMC7DTR037RH4LS4L95NLFI: PUBLIC.ORDER_ITEMS FOREIGN KEY(PRODUCT_ID) REFERENCES PUBLIC.PRODUCTS(ID) ('50c3a533-96fb-49b9-b108-deddd8a63490')"; SQL statement:
+delete from products where id=? [23503-240]
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.39 s -- in cl.sanmarcos.vet.auth.AuthApiTest
+[INFO] Running cl.sanmarcos.vet.ProductApiTest
+2026-12-07T00:08:44.967-03:00  INFO 39212 --- [vet-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [cl.sanmarcos.vet.ProductApiTest]: ProductApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T00:08:44.977-03:00  INFO 39212 --- [vet-api] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration cl.sanmarcos.vet.VetApplication for test class cl.sanmarcos.vet.ProductApiTest
+2026-12-07T00:08:44.978-03:00  INFO 39212 --- [vet-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [cl.sanmarcos.vet.ProductApiTest]: ProductApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T00:08:44.980-03:00  INFO 39212 --- [vet-api] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration cl.sanmarcos.vet.VetApplication for test class cl.sanmarcos.vet.ProductApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-07T00:08:45.019-03:00  INFO 39212 --- [vet-api] [           main] cl.sanmarcos.vet.ProductApiTest          : Starting ProductApiTest using Java 24.0.2 with PID 39212 (started by ALIENWARE X15 R1 in [CARPETA_DEL_PROYECTO]\PARA-GITHUB\sanmarcos-backend)
+2026-12-07T00:08:45.019-03:00  INFO 39212 --- [vet-api] [           main] cl.sanmarcos.vet.ProductApiTest          : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T00:08:45.369-03:00  INFO 39212 --- [vet-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T00:08:45.401-03:00  INFO 39212 --- [vet-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 29 ms. Found 8 JPA repository interfaces.
+2026-12-07T00:08:45.501-03:00  INFO 39212 --- [vet-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-07T00:08:45.502-03:00  INFO 39212 --- [vet-api] [           main] o.a.coyote.http11.Http11Nio2Protocol     : Initializing ProtocolHandler ["http-nio2-auto-2"]
+2026-12-07T00:08:45.503-03:00  INFO 39212 --- [vet-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T00:08:45.503-03:00  INFO 39212 --- [vet-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-07T00:08:45.557-03:00  INFO 39212 --- [vet-api] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 536 ms
+2026-12-07T00:08:45.611-03:00  INFO 39212 --- [vet-api] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07T00:08:45.657-03:00  INFO 39212 --- [vet-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T00:08:45.659-03:00  INFO 39212 --- [vet-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-07T00:08:45.664-03:00  INFO 39212 --- [vet-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:apitest user=DINOBOX
+2026-12-07T00:08:45.665-03:00  INFO 39212 --- [vet-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-07T00:08:45.666-03:00  INFO 39212 --- [vet-api] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:apitest]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: APITEST/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T00:08:45.874-03:00  INFO 39212 --- [vet-api] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T00:08:45.896-03:00  INFO 39212 --- [vet-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T00:08:46.320-03:00  INFO 39212 --- [vet-api] [           main] o.a.coyote.http11.Http11Nio2Protocol     : Starting ProtocolHandler ["http-nio2-auto-2"]
+2026-12-07T00:08:46.324-03:00  INFO 39212 --- [vet-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 54858 (http) with context path '/'
+2026-12-07T00:08:46.328-03:00  INFO 39212 --- [vet-api] [           main] cl.sanmarcos.vet.ProductApiTest          : Started ProductApiTest in 1.342 seconds (process running for 17.603)
+2026-12-07T00:08:46.454-03:00  WARN 39212 --- [vet-api] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-07T00:08:46.454-03:00  WARN 39212 --- [vet-api] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-07T00:08:46.461-03:00  INFO 39212 --- [vet-api] [2-auto-2-exec-3] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07T00:08:46.461-03:00  INFO 39212 --- [vet-api] [2-auto-2-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-07T00:08:46.462-03:00  INFO 39212 --- [vet-api] [2-auto-2-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-07T00:08:47.771-03:00  INFO 39212 --- [vet-api] [2-auto-2-exec-1] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 436 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.867 s -- in cl.sanmarcos.vet.ProductApiTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ vet-api ---
+[INFO] Building jar: [CARPETA_DEL_PROYECTO]\PARA-GITHUB\sanmarcos-backend\target\vet-api-3.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:4.1.2:repackage (repackage) @ vet-api ---
+[INFO] Replacing main artifact [CARPETA_DEL_PROYECTO]\PARA-GITHUB\sanmarcos-backend\target\vet-api-3.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to [CARPETA_DEL_PROYECTO]\PARA-GITHUB\sanmarcos-backend\target\vet-api-3.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  28.481 s
+[INFO] Finished at: 2026-12-07T00:08:49-03:00
+[INFO] ------------------------------------------------------------------------

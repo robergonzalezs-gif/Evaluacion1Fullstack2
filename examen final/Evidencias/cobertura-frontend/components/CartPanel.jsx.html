@@ -1,0 +1,160 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for components/CartPanel.jsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../prettify.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../index.html">All files</a> / <a href="index.html">components</a> CartPanel.jsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">68.42% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>13/19</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">68% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>17/25</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">69.23% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>9/13</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">87.5% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>7/8</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line medium'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import { cartSummary, changeQuantity } from '../utils/cart.js';
+import { formatPrice } from '../utils/validation.js';
+&nbsp;
+export default function CartPanel({ open, onClose, cart, setCart, products, onCheckout, busy = false, error = '', user }) {
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (!open) <span class="cstat-no" title="statement not covered" >return null;</span>
+  const summary = cartSummary(cart, products);
+  const cartProducts = cart.map((item) =&gt; ({ ...item, product: products.find((product) =&gt; product.id === item.id) }));
+  const unavailable = cartProducts.some(item =&gt; !item.product || item.quantity &gt; item.product.stock);
+  function update(item, delta) {
+    setCart(changeQuantity(cart, item.id, delta, item.product.stock));
+  }
+  return (
+    &lt;div className="cart-backdrop" role="presentation" onMouseDown={<span class="fstat-no" title="function not covered" >(e</span>vent) =&gt; { <span class="cstat-no" title="statement not covered" >if (!busy &amp;&amp; event.target === event.currentTarget) <span class="cstat-no" title="statement not covered" >onClose(); </span></span>}}&gt;
+      &lt;section className="cart-panel bg-white shadow-lg" role="dialog" aria-modal="true" aria-labelledby="cart-title"&gt;
+        &lt;div className="d-flex justify-content-between align-items-center border-bottom pb-3"&gt;&lt;h2 id="cart-title" className="h3 mb-0"&gt;Tu carrito&lt;/h2&gt;&lt;button className="btn-close" disabled={busy} aria-label="Cerrar carrito" onClick={onClose} /&gt;&lt;/div&gt;
+        {cartProducts.length === 0 ? <span class="branch-0 cbranch-no" title="branch not covered" >&lt;p className="text-secondary py-4"&gt;Tu carrito está vacío.&lt;/p&gt; </span>: &lt;ul className="list-group list-group-flush my-3"&gt;{cartProducts.map((item) =&gt; !item.product ? &lt;li className="list-group-item px-0" key={item.id}&gt;&lt;span&gt;Producto ya no disponible&lt;/span&gt;&lt;button className="btn btn-outline-danger btn-sm ms-2" disabled={busy} onClick={() =&gt; setCart(cart.filter(entry =&gt; entry.id !== item.id))}&gt;Quitar producto&lt;/button&gt;&lt;/li&gt; : &lt;li className="list-group-item px-0" key={item.id}&gt;&lt;div className="d-flex justify-content-between gap-2"&gt;&lt;div&gt;&lt;strong&gt;{item.product.name}&lt;/strong&gt;&lt;div className="small text-secondary"&gt;{formatPrice(item.product.price)} c/u&lt;/div&gt;&lt;div className="btn-group btn-group-sm mt-2" aria-label={`Cantidad ${item.product.name}`}&gt;&lt;button className="btn btn-outline-secondary" aria-label="Restar" disabled={busy} onClick={() =&gt; update(item, -1)}&gt;−&lt;/button&gt;&lt;span className="btn btn-light disabled"&gt;{item.quantity}&lt;/span&gt;&lt;button className="btn btn-outline-secondary" aria-label="Sumar" disabled={busy} onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >update(item, 1)}</span>&gt;+&lt;/button&gt;&lt;button className="btn btn-outline-danger" disabled={busy} aria-label="Eliminar" onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setCart(cart.filter(<span class="fstat-no" title="function not covered" >(e</span>ntry) =&gt; <span class="cstat-no" title="statement not covered" >entry.id !== item.id)</span>)}</span>&gt;×&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;strong&gt;{formatPrice(item.product.price * item.quantity)}&lt;/strong&gt;&lt;/div&gt;&lt;/li&gt;)}&lt;/ul&gt;}
+        &lt;div className="d-flex justify-content-between fs-5 border-top pt-3"&gt;&lt;span&gt;Total&lt;/span&gt;&lt;strong&gt;{formatPrice(summary.total)}&lt;/strong&gt;&lt;/div&gt;
+        {unavailable &amp;&amp; &lt;p className="text-danger mt-2" role="alert"&gt;Hay productos sin stock suficiente o que ya no están disponibles. Ajusta las cantidades o quítalos para continuar.&lt;/p&gt;}
+        &lt;button className="btn btn-success w-100 mt-3" disabled={busy || cart.length === 0 || unavailable} onClick={onCheckout}&gt;{busy ? 'Confirmando…' : user ? 'Confirmar orden' : <span class="branch-1 cbranch-no" title="branch not covered" >'Iniciar sesión para comprar'}</span>&lt;/button&gt;{error &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;p className="text-danger mt-2" role="alert"&gt;{error}&lt;/p&gt;}</span>
+        &lt;p className="small text-secondary mt-3"&gt;Demostración académica: registra la orden y actualiza el stock; no procesa pagos.&lt;/p&gt;
+      &lt;/section&gt;
+    &lt;/div&gt;
+  );
+}
+&nbsp;
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-07T03:08:30.897Z
+            </div>
+        <script src="../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../sorter.js"></script>
+        <script src="../block-navigation.js"></script>
+    </body>
+</html>
+    

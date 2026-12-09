@@ -1,0 +1,322 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for components/AdminPanel.jsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../prettify.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../index.html">All files</a> / <a href="index.html">components</a> AdminPanel.jsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">80% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>68/85</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">87.78% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>115/131</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">62.5% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>15/24</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">92% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>46/50</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-yes">33x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">31x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">24x</span>
+<span class="cline-any cline-yes">81x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import ContactInbox from './ContactInbox.jsx';
+import { useState } from 'react';
+import { RegisterForm } from './AuthForms.jsx';
+import OrdersPanel from './OrdersPanel.jsx';
+import { formatPrice, validateProduct } from '../utils/validation.js';
+&nbsp;
+const blankProduct = { id: '', code: '', name: '', description: '', category: 'Alimentos', price: '', stock: '', critical: '5', icon: '🐾' };
+&nbsp;
+export default function AdminPanel({ user, products, onSaveProduct, onDeleteProduct, users, onChangeUserRole, onDeleteUser, onUpdateUser, orders = [], orderError, onReloadOrders, onUpdateOrder, onDeleteOrder }) {
+  const [editingUser, setEditingUser] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [failure, setFailure] = useState('');
+  const [deleting, setDeleting] = useState(null);
+  const [tab, setTab] = useState('products');
+  const [editing, setEditing] = useState(null);
+  const [errors, setErrors] = useState({});
+  const [notice, setNotice] = useState('');
+  const [selectedOrder, setSelectedOrder] = useState(null);
+  const [selectedProduct, setSelectedProduct] = useState(null);
+  const isAdmin = user?.role === 'Administrador';
+  if (!user || !['Administrador', 'Vendedor'].includes(user.role)) return &lt;main className="container py-5"&gt;&lt;div className="alert alert-warning"&gt;&lt;h1 className="h3"&gt;Acceso restringido&lt;/h1&gt;&lt;p&gt;El panel está disponible para Administradores y Vendedores.&lt;/p&gt;&lt;a className="btn btn-success" href="#/login"&gt;Iniciar sesión&lt;/a&gt;&lt;/div&gt;&lt;/main&gt;;
+  async function saveProduct(event) {
+    event.preventDefault();
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (busy) <span class="cstat-no" title="statement not covered" >return;</span>
+    setNotice(''); setFailure('');
+    const data = new FormData(event.currentTarget);
+    const product = Object.fromEntries(data.entries());
+&nbsp;
+    product.id = editing?.id;
+    product.icon = editing?.icon || '🐾';
+    const nextErrors = validateProduct(product, products);
+    setErrors(nextErrors);
+    if (Object.keys(nextErrors).length) return;
+    setBusy(true);
+    try {
+      await onSaveProduct({ ...product, price: Number(product.price), stock: Number(product.stock), critical: product.critical === "" ? <span class="branch-0 cbranch-no" title="branch not covered" >null </span>: Number(product.critical), previousPrice: product.previousPrice === "" || <span class="branch-1 cbranch-no" title="branch not covered" >product.previousPrice == null </span>? null : <span class="branch-1 cbranch-no" title="branch not covered" >Number(product.previousPrice) </span>}, Boolean(editing?.id));
+      setEditing(null); setNotice('Producto guardado en el servidor.');
+    } catch (error) { setFailure(error.message); setErrors(error.fields || {}); }
+    finally { setBusy(false); }
+  }
+  async function removeProduct() {
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (busy || !deleting) <span class="cstat-no" title="statement not covered" >return;</span>
+    setBusy(true); setFailure(''); setNotice('');
+    try { await onDeleteProduct(deleting); <span class="missing-if-branch" title="if path not taken" >I</span>if (editing?.id === deleting.id) <span class="cstat-no" title="statement not covered" >setEditing(null); </span>setDeleting(null); setNotice('Producto eliminado del servidor.'); }
+    catch (error) { <span class="cstat-no" title="statement not covered" >setFailure(error.message); </span>}
+    finally { setBusy(false); }
+  }
+  async function changeRole(id, role) {
+    setBusy(true); setFailure('');
+    try { await onChangeUserRole(id, role); } catch (error) { <span class="cstat-no" title="statement not covered" >setFailure(error.message); </span>}
+    finally { setBusy(false); }
+  }
+  async function removeUser(id) {
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (!window.confirm('¿Eliminar esta cuenta y cerrar sus sesiones?')) <span class="cstat-no" title="statement not covered" >return;</span>
+    setBusy(true); setFailure('');
+    try { await onDeleteUser(id); } catch (error) { <span class="cstat-no" title="statement not covered" >setFailure(error.message); </span>}
+    finally { setBusy(false); }
+  }
+&nbsp;
+  return (
+    &lt;main className="container py-5"&gt;
+      &lt;div className="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4"&gt;&lt;div&gt;&lt;p className="eyebrow mb-1"&gt;Gestión interna&lt;/p&gt;&lt;h1 className="display-6 fw-bold mb-1"&gt;Panel administrativo&lt;/h1&gt;&lt;p className="text-secondary mb-0"&gt;Sesión: {user.name} · Rol: {user.role}&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
+      {failure &amp;&amp; &lt;div className="alert alert-danger" role="alert"&gt;{failure}&lt;/div&gt;}
+      {deleting &amp;&amp; &lt;div className="alert alert-warning" role="alert"&gt;&lt;p&gt;¿Eliminar «{deleting.name}» del catálogo?&lt;/p&gt;&lt;button className="btn btn-danger me-2" disabled={busy} onClick={removeProduct}&gt;Confirmar eliminación&lt;/button&gt;&lt;button className="btn btn-outline-secondary" disabled={busy} onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setDeleting(null)}</span>&gt;Cancelar eliminación&lt;/button&gt;&lt;/div&gt;}
+      &lt;ul className="nav nav-tabs mb-4" role="tablist"&gt;&lt;li className="nav-item"&gt;&lt;button className={`nav-link ${tab === 'products' ? 'active' : ''}`} onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setTab('products')}</span>&gt;Productos&lt;/button&gt;&lt;/li&gt;{isAdmin &amp;&amp; &lt;li className="nav-item"&gt;&lt;button className={`nav-link ${tab === 'users' ? 'active' : ''}`} onClick={() =&gt; setTab('users')}&gt;Usuarios&lt;/button&gt;&lt;/li&gt;}&lt;li className="nav-item"&gt;&lt;button className={`nav-link ${tab === 'orders' ? 'active' : ''}`} onClick={() =&gt; setTab('orders')}&gt;Órdenes&lt;/button&gt;&lt;/li&gt;{isAdmin &amp;&amp; &lt;li className="nav-item"&gt;&lt;button className={`nav-link ${tab === 'contact' ? <span class="branch-0 cbranch-no" title="branch not covered" >'active' </span>: ''}`} onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setTab('contact')}</span>&gt;Consultas&lt;/button&gt;&lt;/li&gt;}&lt;/ul&gt;
+      {tab === 'contact' &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >isAdmin </span>&amp;&amp; <span class="branch-2 cbranch-no" title="branch not covered" >&lt;ContactInbox /&gt;}</span>
+      {tab === 'products' &amp;&amp; &lt;section&gt;&lt;div className="d-flex justify-content-between align-items-center mb-3"&gt;&lt;h2 className="h3"&gt;Productos&lt;/h2&gt;{isAdmin &amp;&amp; &lt;button className="btn btn-success" disabled={busy} onClick={() =&gt; { setEditing(blankProduct); setErrors({}); }}&gt;Agregar producto&lt;/button&gt;}&lt;/div&gt;{notice &amp;&amp; &lt;p className="text-success" role="status"&gt;{notice}&lt;/p&gt;}
+        {selectedProduct &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;article className="card card-body mb-3"&gt;&lt;h3 className="h5"&gt;Detalle de {selectedProduct.name}&lt;/h3&gt;&lt;p&gt;{selectedProduct.description}&lt;/p&gt;&lt;p&gt;{selectedProduct.category} · {formatPrice(selectedProduct.price)} · Stock: {selectedProduct.stock}&lt;/p&gt;&lt;button className="btn btn-outline-secondary" onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setSelectedProduct(null)}</span>&gt;Cerrar detalle de producto&lt;/button&gt;&lt;/article&gt;}</span>
+        &lt;div className="table-responsive"&gt;&lt;table className="table table-hover align-middle"&gt;&lt;thead className="table-light"&gt;&lt;tr&gt;&lt;th&gt;Código&lt;/th&gt;&lt;th&gt;Producto&lt;/th&gt;&lt;th&gt;Precio&lt;/th&gt;&lt;th&gt;Stock&lt;/th&gt;&lt;th&gt;Estado&lt;/th&gt;{isAdmin &amp;&amp; &lt;th&gt;Acciones&lt;/th&gt;}&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;{products.map((product) =&gt; &lt;tr key={product.id}&gt;&lt;td&gt;{product.code}&lt;/td&gt;&lt;td&gt;&lt;button className="btn btn-link p-0" onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setSelectedProduct(product)}</span>&gt;{product.name}&lt;/button&gt;&lt;small className="d-block text-secondary"&gt;{product.category}&lt;/small&gt;&lt;/td&gt;&lt;td&gt;{formatPrice(product.price)}&lt;/td&gt;&lt;td&gt;{product.stock}&lt;/td&gt;&lt;td&gt;{product.critical != null &amp;&amp; product.stock &lt;= product.critical ? <span class="branch-0 cbranch-no" title="branch not covered" >&lt;span className="badge text-bg-warning"&gt;Stock crítico&lt;/span&gt; </span>: &lt;span className="badge text-bg-success"&gt;Disponible&lt;/span&gt;}&lt;/td&gt;{isAdmin &amp;&amp; &lt;td&gt;&lt;button className="btn btn-sm btn-outline-success me-2" disabled={busy} onClick={() =&gt; { setEditing(product); setErrors({}); }}&gt;Editar&lt;/button&gt;&lt;button className="btn btn-sm btn-outline-danger" disabled={busy} onClick={() =&gt; setDeleting(product)}&gt;Eliminar&lt;/button&gt;&lt;/td&gt;}&lt;/tr&gt;)}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+        {isAdmin &amp;&amp; editing &amp;&amp; &lt;form key={editing.id || "new"} className="card card-body mt-4" onSubmit={saveProduct} noValidate&gt;&lt;h3 className="h4"&gt;{editing.id ? 'Editar producto' : 'Nuevo producto'}&lt;/h3&gt;&lt;div className="row g-3"&gt;{[['code','Código'],['name','Nombre'],['description','Descripción'],['category','Categoría'],['image','Imagen (URL opcional)'],['price','Precio'],['previousPrice','Precio anterior (opcional, para ofertas)'],['stock','Stock'],['critical','Stock crítico']].map(([name,label])=&gt;&lt;div key={name} className={name==='description'?'col-12':'col-md-6'}&gt;&lt;label className="form-label w-100"&gt;{label}{name==='category'?&lt;select name={name} defaultValue={editing[name] ?? <span class="branch-1 cbranch-no" title="branch not covered" >""}</span> className="form-select"&gt;&lt;option&gt;Alimentos&lt;/option&gt;&lt;option&gt;Salud&lt;/option&gt;&lt;option&gt;Higiene&lt;/option&gt;&lt;option&gt;Accesorios&lt;/option&gt;&lt;option&gt;Juguetes&lt;/option&gt;&lt;/select&gt;:name==='description'?&lt;textarea name={name} maxLength="500" defaultValue={editing[name] ?? <span class="branch-1 cbranch-no" title="branch not covered" >""}</span> className={`form-control ${errors[name]?<span class="branch-0 cbranch-no" title="branch not covered" >'is-invalid':</span>''}`} /&gt;:&lt;input name={name} required={name!=='critical'&amp;&amp;name!=='image'&amp;&amp;name!=='previousPrice'} maxLength={name==='name'?100:undefined} min={name==='stock'||name==='critical'||(name==='price'||name==='previousPrice')?0:undefined} step={(name==='price'||name==='previousPrice')?'0.01':name==='stock'||name==='critical'?'1':undefined} type={(name==='price'||name==='previousPrice')||name==='stock'||name==='critical'?'number':name==='image'?'url':'text'} defaultValue={editing[name] ?? ""} className={`form-control ${errors[name]?'is-invalid':''}`} /&gt;}{errors[name]&amp;&amp;&lt;span className="invalid-feedback"&gt;{errors[name]}&lt;/span&gt;}&lt;/label&gt;&lt;/div&gt;)}&lt;/div&gt;&lt;div className="mt-3"&gt;&lt;button disabled={busy} className="btn btn-success me-2"&gt;{busy ? "Guardando…" : "Guardar producto"}&lt;/button&gt;&lt;button type="button" className="btn btn-outline-secondary" disabled={busy} onClick={<span class="fstat-no" title="function not covered" >()</span>=&gt;<span class="cstat-no" title="statement not covered" >setEditing(null)}</span>&gt;Cancelar&lt;/button&gt;&lt;/div&gt;&lt;/form&gt;}
+      &lt;/section&gt;}
+      {tab === 'users' &amp;&amp; isAdmin &amp;&amp; &lt;section&gt;&lt;div className="d-flex justify-content-between align-items-center mb-3"&gt;&lt;h2 className="h3"&gt;Usuarios registrados&lt;/h2&gt;&lt;a className="btn btn-success" href="#/registro-admin"&gt;Crear usuario&lt;/a&gt;&lt;/div&gt;&lt;div className="table-responsive"&gt;&lt;table className="table align-middle"&gt;&lt;thead className="table-light"&gt;&lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;th&gt;Correo&lt;/th&gt;&lt;th&gt;Rol&lt;/th&gt;&lt;th&gt;Acciones&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;{users.map((item)=&gt;&lt;tr key={item.id}&gt;&lt;td&gt;{item.name} {item.lastName || ''}&lt;/td&gt;&lt;td&gt;{item.email}&lt;/td&gt;&lt;td&gt;&lt;select disabled={busy || item.id === user.id} className="form-select form-select-sm" value={item.role} onChange={(event)=&gt;changeRole(item.id,event.target.value)}&gt;&lt;option&gt;Cliente&lt;/option&gt;&lt;option&gt;Vendedor&lt;/option&gt;&lt;option&gt;Administrador&lt;/option&gt;&lt;/select&gt;&lt;/td&gt;&lt;td&gt;&lt;button className="btn btn-sm btn-outline-success me-2" disabled={busy} onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setEditingUser(item)}</span>&gt;Editar usuario&lt;/button&gt;&lt;button className="btn btn-sm btn-outline-danger" disabled={busy || item.id === user.id} onClick={()=&gt;removeUser(item.id)}&gt;Eliminar&lt;/button&gt;&lt;/td&gt;&lt;/tr&gt;)}&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/section&gt;}
+      {tab === 'users' &amp;&amp; isAdmin &amp;&amp; editingUser &amp;&amp; <span class="branch-3 cbranch-no" title="branch not covered" >&lt;div&gt;&lt;button className="btn btn-outline-secondary" onClick={<span class="fstat-no" title="function not covered" >()</span> =&gt; <span class="cstat-no" title="statement not covered" >setEditingUser(null)}</span>&gt;Cerrar edición de usuario&lt;/button&gt;&lt;RegisterForm key={editingUser.id} initialUser={editingUser} adminMode onRegister={<span class="fstat-no" title="function not covered" >as</span>ync data =&gt; { <span class="cstat-no" title="statement not covered" >await onUpdateUser(editingUser.id, data); <span class="cstat-no" title="statement not covered" ></span>setEditingUser(null); </span>}} /&gt;&lt;/div&gt;}</span>
+      {tab === 'orders'  &amp;&amp; &lt;OrdersPanel orders={orders} admin={isAdmin} error={orderError} onReload={onReloadOrders} onUpdate={onUpdateOrder} onDelete={onDeleteOrder} /&gt;}
+    &lt;/main&gt;
+  );
+}
+&nbsp;
+&nbsp;
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-07T03:08:30.897Z
+            </div>
+        <script src="../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../sorter.js"></script>
+        <script src="../block-navigation.js"></script>
+    </body>
+</html>
+    

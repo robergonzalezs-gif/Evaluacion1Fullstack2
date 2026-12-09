@@ -1,0 +1,67 @@
+{
+  "fecha": "2026-12-07",
+  "motor": "8.0.45",
+  "base": "dinobox",
+  "puerto": 33316,
+  "checks": [
+    {
+      "prueba": "POST producto 201 y registro confirmado directamente en MySQL",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "PUT producto 200 y precio actualizado en MySQL",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Código duplicado 409 y stock negativo 400",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Escritura de productos bloqueada sin sesión y para vendedor",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Compra guarda orden, detalle, dirección y descuenta stock en MySQL",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Reintento idempotente: no duplica pedido ni descuento",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Cliente solo ve sus órdenes; vendedor consulta sin editar",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Cancelación repone stock y eliminación de orden cancelada funciona",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Renovación de sesión y cierre con revocación de acceso",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Contacto persistido y lectura restringida a administrador",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Edición completa de usuario persistida",
+      "resultado": "APROBADA"
+    },
+    {
+      "prueba": "Dinobox: registro, avance e historial público",
+      "resultado": "APROBADA"
+    }
+  ],
+  "resultado": "APROBADO",
+  "datos": "Registros temporales retirados; productos, usuarios, órdenes y encomiendas preexistentes conservados.",
+  "conteos_finales": {
+    "app_user": 1,
+    "products": 6,
+    "shop_orders": 0,
+    "order_items": 0,
+    "contact_messages": 0,
+    "encomienda": 2,
+    "evento_encomienda": 2
+  }
+}
